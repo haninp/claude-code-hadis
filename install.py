@@ -1,7 +1,8 @@
 #!/usr/bin/env python3
 """Pasang kumpulan hadis sebagai teks loading (spinner) di Claude Code.
 
-  python3 install.py              pasang / perbarui
+  python3 install.py              pasang / perbarui (bahasa Indonesia)
+  python3 install.py --lang en    pasang versi bahasa Inggris
   python3 install.py --dry-run    lihat hasilnya tanpa menulis apa pun
   python3 install.py --check      validasi hadis.json saja
   python3 install.py --uninstall  kembali ke teks loading bawaan
@@ -17,7 +18,11 @@ from pathlib import Path
 DATA = Path(__file__).resolve().parent / "hadis.json"
 
 
-def baca_hadis():
+# bahasa -> (kunci di hadis.json, awalan sumber)
+BAHASA = {"id": ("teks", "HR. "), "en": ("en", "")}
+
+
+def baca_hadis(bahasa):
     try:
         data = json.loads(DATA.read_text(encoding="utf-8"))
     except (OSError, ValueError) as e:
@@ -26,13 +31,14 @@ def baca_hadis():
         sys.exit("hadis.json harus berupa daftar yang tidak kosong")
     hasil = []
     for i, h in enumerate(data, 1):
-        for kunci in ("teks", "sumber"):
+        for kunci in ("teks", "en", "sumber"):
             nilai = h.get(kunci) if isinstance(h, dict) else None
             if not isinstance(nilai, str) or not nilai.strip():
                 sys.exit(f"hadis ke-{i}: '{kunci}' wajib diisi")
             if not nilai.isprintable():
                 sys.exit(f"hadis ke-{i}: '{kunci}' memuat enter atau karakter kontrol")
-        hasil.append(f"{h['teks'].strip()} (HR. {h['sumber'].strip()})")
+        kunci_teks, awalan = BAHASA[bahasa]
+        hasil.append(f"{h[kunci_teks].strip()} ({awalan}{h['sumber'].strip()})")
     return hasil
 
 
@@ -43,9 +49,10 @@ def main():
     g.add_argument("--dry-run", action="store_true")
     g.add_argument("--check", action="store_true")
     g.add_argument("--uninstall", action="store_true")
+    p.add_argument("--lang", choices=sorted(BAHASA), default="id")
     a = p.parse_args()
 
-    verbs = [] if a.uninstall else baca_hadis()
+    verbs = [] if a.uninstall else baca_hadis(a.lang)
     if a.check:
         print(f"OK: {len(verbs)} hadis valid")
         return

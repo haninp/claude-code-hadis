@@ -1,5 +1,7 @@
 # claude-code-hadis
 
+**Bahasa Indonesia** · [English](README.en.md)
+
 Ganti teks loading di [Claude Code](https://claude.com/claude-code) ("Thinking…", "Pondering…", dan sejenisnya) dengan hadis shahih riwayat Imam Bukhari dan Imam Muslim. Selagi menunggu AI bekerja, ada yang baik untuk dibaca.
 
 ```
@@ -43,6 +45,8 @@ py install.py --dry-run
 py install.py
 ```
 
+Mau hadisnya tampil dalam bahasa Inggris? Tambahkan `--lang en`, misalnya `python3 install.py --lang en`.
+
 Mulai ulang Claude Code, selesai.
 
 ### Cara 3: manual, tanpa script
@@ -82,7 +86,7 @@ Kalau ada hadis baru atau koreksi di repo:
 
 ```bash
 git pull
-python3 install.py
+python3 install.py             # tambahkan --lang en kalau memakai versi Inggris
 ```
 
 ## Melepas
@@ -95,7 +99,7 @@ Atau hapus kunci `spinnerVerbs` dari `settings.json`.
 
 ## Catatan tentang isi
 
-Kumpulan ini sengaja hanya memuat **hadis yang sabdanya pendek**, sehingga bisa tampil utuh, bukan potongan dari hadis panjang. Sanad serta kisah atau dialog yang melatarinya tidak ditampilkan, dan redaksi antar-riwayat bisa sedikit berbeda. Terjemahan Indonesianya belum ditinjau ahli dan bukan rujukan fatwa. Untuk riwayat lengkap dan konteksnya, buka sumbernya di [sunnah.com/bukhari](https://sunnah.com/bukhari) atau [sunnah.com/muslim](https://sunnah.com/muslim) dan bertanyalah kepada ahlinya. Menemukan yang keliru? [Laporkan di sini](https://github.com/haninp/claude-code-hadis/issues/new/choose).
+Kumpulan ini sengaja hanya memuat **hadis yang sabdanya pendek**, sehingga bisa tampil utuh, bukan potongan dari hadis panjang. Sanad serta kisah atau dialog yang melatarinya tidak ditampilkan, dan redaksi antar-riwayat bisa sedikit berbeda. Terjemahan Indonesia dan Inggrisnya belum ditinjau ahli dan bukan rujukan fatwa. Untuk riwayat lengkap dan konteksnya, buka sumbernya di [sunnah.com/bukhari](https://sunnah.com/bukhari) atau [sunnah.com/muslim](https://sunnah.com/muslim) dan bertanyalah kepada ahlinya. Menemukan yang keliru? [Laporkan di sini](https://github.com/haninp/claude-code-hadis/issues/new/choose).
 
 ## Lisensi
 
@@ -103,4 +107,4 @@ Kumpulan ini sengaja hanya memuat **hadis yang sabdanya pendek**, sehingga bisa 
 
 ---
 
-**English:** Replaces Claude Code's loading spinner text with authentic hadiths (Sahih al-Bukhari and Sahih Muslim, in Indonesian). Run `python3 install.py`, restart Claude Code. `--uninstall` reverts it. Corrections and additions are welcome via pull request.
+**English:** Replaces Claude Code's loading spinner text with authentic hadiths from Sahih al-Bukhari and Sahih Muslim, in Indonesian or English. See [README.en.md](README.en.md).

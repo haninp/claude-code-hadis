@@ -14,9 +14,12 @@ Tidak perlu bisa git. Buka [Issues → New issue](https://github.com/haninp/clau
    ```json
    {
      "teks": "Kezaliman adalah kegelapan-kegelapan pada hari kiamat",
+     "en": "Oppression will be layers of darkness on the Day of Resurrection",
      "sumber": "Bukhari 2447, Muslim 2579"
    }
    ```
+
+   `teks` adalah terjemahan Indonesia dan `en` terjemahan Inggris. Keduanya wajib diisi.
 
 3. Klik **Propose changes**, lalu buat pull request. Di deskripsinya, sertakan tautan ke hadisnya (mis. https://sunnah.com/bukhari:2447).
 

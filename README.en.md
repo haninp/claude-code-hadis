@@ -1,0 +1,104 @@
+# claude-code-hadis
+
+[Bahasa Indonesia](README.md) · **English**
+
+Replace the loading text in [Claude Code](https://claude.com/claude-code) ("Thinking…", "Pondering…" and the like) with authentic hadiths from Sahih al-Bukhari and Sahih Muslim. Something good to read while the AI works.
+
+```
+✻ Every good deed is charity (Bukhari 6021)…
+```
+
+The collection lives in [`hadis.json`](hadis.json) (the `en` field is the English text) and anyone can correct or add to it. See [CONTRIBUTING.md](CONTRIBUTING.md) (in Indonesian; issues and pull requests in English are welcome).
+
+## Install
+
+Pick one.
+
+### Option 1: ask Claude Code to do it
+
+Open Claude Code and paste:
+
+```text
+Clone https://github.com/haninp/claude-code-hadis into my home folder,
+read its install.py first, run it with --lang en --dry-run, and if it looks safe install it with --lang en.
+```
+
+### Option 2: terminal
+
+Requires `git` and Python 3.8+. No extra libraries.
+
+**macOS / Linux**
+
+```bash
+git clone https://github.com/haninp/claude-code-hadis.git
+cd claude-code-hadis
+python3 install.py --lang en --dry-run   # preview
+python3 install.py --lang en             # install
+```
+
+**Windows (PowerShell)**
+
+```powershell
+git clone https://github.com/haninp/claude-code-hadis.git
+cd claude-code-hadis
+py install.py --lang en --dry-run
+py install.py --lang en
+```
+
+Restart Claude Code and you're done. Without `--lang en`, the Indonesian version is installed.
+
+### Option 3: manual, no script
+
+1. Open the Claude Code settings file:
+   - macOS / Linux: `~/.claude/settings.json`
+   - Windows: `%USERPROFILE%\.claude\settings.json`
+2. Add the `spinnerVerbs` key to the existing JSON object (keep your other settings):
+
+   ```json
+   {
+     "spinnerVerbs": {
+       "mode": "replace",
+       "verbs": [
+         "Do not get angry (Bukhari 6116)",
+         "Every good deed is charity (Bukhari 6021)",
+         "A person will be with those whom they love (Bukhari 6168)"
+       ]
+     }
+   }
+   ```
+
+3. Save and restart Claude Code.
+
+`"mode": "replace"` shows hadiths only. Use `"append"` to mix them with the built-in text.
+
+## What `install.py` does
+
+- Reads `hadis.json` and sets **only** the `spinnerVerbs` key in `settings.json`. Other settings are untouched. If you already have your own `spinnerVerbs`, it is replaced.
+- Creates a `settings.json.backup-<time>` backup before writing.
+- Stops without changing anything if your `settings.json` is not valid JSON.
+- Does not access the internet.
+
+The script's messages are in Indonesian.
+
+## Update
+
+```bash
+git pull
+python3 install.py --lang en
+```
+
+## Uninstall
+
+```bash
+python3 install.py --uninstall
+```
+
+Or delete the `spinnerVerbs` key from `settings.json`.
+
+## About the content
+
+This collection intentionally includes only **hadiths in which the Prophet's words ﷺ are short**, so they can be shown in full rather than as an excerpt from a longer hadith. The chain of narration and any surrounding story or dialogue are not shown, and wording can differ slightly between narrations. The Indonesian and English translations have not been reviewed by a scholar and are not a basis for religious rulings. For the full narrations and their context, see [sunnah.com/bukhari](https://sunnah.com/bukhari) or [sunnah.com/muslim](https://sunnah.com/muslim) and ask people of knowledge. Found a mistake? [Report it here](https://github.com/haninp/claude-code-hadis/issues/new/choose).
+
+## License
+
+[MIT](LICENSE). Free to use, copy and modify.
