@@ -3,7 +3,7 @@
 Ganti teks loading di [Claude Code](https://claude.com/claude-code) ("Thinking…", "Pondering…", dan sejenisnya) dengan hadis shahih riwayat Imam Bukhari dan Imam Muslim. Selagi menunggu AI bekerja, ada yang baik untuk dibaca.
 
 ```
-✻ Permudahlah dan jangan mempersulit (HR. Bukhari 69, Muslim 1734)…
+✻ Setiap kebaikan adalah sedekah (HR. Bukhari 6021)…
 ```
 
 Kumpulan hadisnya ada di [`hadis.json`](hadis.json) dan terbuka untuk dikoreksi, ditambah, atau diganti oleh siapa saja. Lihat [CONTRIBUTING.md](CONTRIBUTING.md).
@@ -57,9 +57,9 @@ Mulai ulang Claude Code, selesai.
      "spinnerVerbs": {
        "mode": "replace",
        "verbs": [
-         "Sesungguhnya amal itu tergantung niatnya (HR. Bukhari 1, Muslim 1907)",
-         "Permudahlah dan jangan mempersulit (HR. Bukhari 69, Muslim 1734)",
-         "Berkatalah yang baik atau diam (HR. Bukhari 6018, Muslim 47)"
+         "Jangan marah (HR. Bukhari 6116)",
+         "Setiap kebaikan adalah sedekah (HR. Bukhari 6021)",
+         "Seseorang akan bersama orang yang dicintainya (HR. Bukhari 6168)"
        ]
      }
    }
@@ -95,7 +95,7 @@ Atau hapus kunci `spinnerVerbs` dari `settings.json`.
 
 ## Catatan tentang isi
 
-Teks berbahasa Indonesia di sini adalah **terjemahan ringkas**, sering hanya potongan dari hadis yang lebih panjang, dan bukan rujukan fatwa. Untuk matan lengkap dan konteksnya, buka sumbernya di [sunnah.com/bukhari](https://sunnah.com/bukhari) atau [sunnah.com/muslim](https://sunnah.com/muslim) dan bertanyalah kepada ahlinya. Menemukan yang keliru? [Laporkan di sini](https://github.com/haninp/claude-code-hadis/issues/new/choose).
+Kumpulan ini sengaja hanya memuat **hadis yang sabdanya pendek**, sehingga bisa tampil utuh, bukan potongan dari hadis panjang. Sanad serta kisah atau dialog yang melatarinya tidak ditampilkan, dan redaksi antar-riwayat bisa sedikit berbeda. Terjemahan Indonesianya belum ditinjau ahli dan bukan rujukan fatwa. Untuk riwayat lengkap dan konteksnya, buka sumbernya di [sunnah.com/bukhari](https://sunnah.com/bukhari) atau [sunnah.com/muslim](https://sunnah.com/muslim) dan bertanyalah kepada ahlinya. Menemukan yang keliru? [Laporkan di sini](https://github.com/haninp/claude-code-hadis/issues/new/choose).
 
 ## Lisensi
 

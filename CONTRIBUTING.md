@@ -13,12 +13,12 @@ Tidak perlu bisa git. Buka [Issues → New issue](https://github.com/haninp/clau
 
    ```json
    {
-     "teks": "Permudahlah dan jangan mempersulit",
-     "sumber": "Bukhari 69, Muslim 1734"
+     "teks": "Kezaliman adalah kegelapan-kegelapan pada hari kiamat",
+     "sumber": "Bukhari 2447, Muslim 2579"
    }
    ```
 
-3. Klik **Propose changes**, lalu buat pull request. Di deskripsinya, sertakan tautan ke hadisnya (mis. https://sunnah.com/bukhari:69).
+3. Klik **Propose changes**, lalu buat pull request. Di deskripsinya, sertakan tautan ke hadisnya (mis. https://sunnah.com/bukhari:2447).
 
 Kalau bekerja di lokal, jalankan `python3 install.py --check` sebelum mengirim.
 
@@ -26,8 +26,8 @@ Kalau bekerja di lokal, jalankan `python3 install.py --check` sebelum mengirim.
 
 1. **Hanya hadis dari Shahih al-Bukhari dan/atau Shahih Muslim.**
 2. **Nomor wajib bisa dicek.** Penomoran mengikuti sunnah.com (Bukhari: Fathul Bari; Muslim: Muhammad Fu'ad Abdul Baqi). Sertakan tautannya di pull request.
-3. **Terjemahan setia pada makna.** Boleh ringkas atau mengambil satu potongan, asal potongan itu tidak mengubah maksud hadisnya. Sebutkan rujukan terjemahan bila ada.
-4. **Pendek.** Teks tampil di satu baris terminal; usahakan di bawah ±90 karakter.
+3. **Sabda utuh, bukan potongan.** Pilih hadis yang sabda Nabi ﷺ pada nomor itu memang pendek, lalu terjemahkan seluruhnya. Jangan mengambil satu kalimat dari hadis yang panjang. Sanad dan kisah pengantarnya tidak perlu ikut. Sebutkan rujukan terjemahan bila ada.
+4. **Pendek.** Teks tampil sebagai teks loading di terminal; maksimal ±110 karakter. Kalau terjemahan utuhnya lebih panjang dari itu, pilih hadis lain.
 5. **Netral.** Hindari pilihan yang dimaksudkan untuk menyerang kelompok atau mazhab tertentu.
 
 ## Adab diskusi
