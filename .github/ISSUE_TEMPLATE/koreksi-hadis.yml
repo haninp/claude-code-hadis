@@ -1,0 +1,32 @@
+name: Koreksi atau usul hadis
+description: Laporkan terjemahan/nomor yang keliru, atau usulkan hadis baru
+body:
+  - type: dropdown
+    attributes:
+      label: Jenis
+      options:
+        - Koreksi terjemahan
+        - Koreksi nomor atau sumber
+        - Usul hadis baru
+        - Usul hadis diganti atau dihapus
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Teks sekarang
+      description: Kosongkan bila ini usul hadis baru.
+  - type: textarea
+    attributes:
+      label: Teks usulan
+  - type: input
+    attributes:
+      label: Sumber
+      placeholder: "Bukhari 69, Muslim 1734"
+    validations:
+      required: true
+  - type: textarea
+    attributes:
+      label: Tautan atau alasan
+      description: Mis. https://sunnah.com/bukhari:69
+    validations:
+      required: true
