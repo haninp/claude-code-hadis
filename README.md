@@ -101,6 +101,18 @@ Atau hapus kunci `spinnerVerbs` dari `settings.json`.
 
 Kumpulan ini sengaja hanya memuat **hadis yang sabdanya pendek**, sehingga bisa tampil utuh, bukan potongan dari hadis panjang. Sanad serta kisah atau dialog yang melatarinya tidak ditampilkan, dan redaksi antar-riwayat bisa sedikit berbeda. Terjemahan Indonesia dan Inggrisnya belum ditinjau ahli dan bukan rujukan fatwa. Untuk riwayat lengkap dan konteksnya, buka sumbernya di [sunnah.com/bukhari](https://sunnah.com/bukhari) atau [sunnah.com/muslim](https://sunnah.com/muslim) dan bertanyalah kepada ahlinya. Menemukan yang keliru? [Laporkan di sini](https://github.com/haninp/claude-code-hadis/issues/new/choose).
 
+## Perbendaharaan kutipan (`kutipan.json`)
+
+Berkas ini **bukan** untuk teks loading. Isinya 169 redaksi kutipan berbahasa Indonesia yang dikutip artikel di [atsar.id](https://www.atsar.id), dari 152 nomor hadis (Bukhari 61, Muslim 108) — dikumpulkan sebagai bahan rujukan.
+
+Tiap entri berisi `teks` (kutipan apa adanya dari artikel), `sumber` (nomor, penomoran sama dengan sunnah.com), `url` (artikel asal), `judul`, dan `tanggal` (`YYYY-MM`, diambil dari URL artikel).
+
+- Nomor sudah dicocokkan ke penomoran sunnah.com; **teksnya belum ditinjau ahli** — bisa berupa potongan atau parafrase, dan redaksi antar-riwayat bisa berbeda. Bukan rujukan fatwa.
+- Saringan yang dipakai: panjang 25–160 karakter, minimal 5 kata, tanpa angka/`HR`/kurung/URL, tanpa aksara Arab, diakhiri tanda baca.
+- `install.py` tidak membaca berkas ini; hanya `hadis.json` yang dipakai untuk spinner.
+- atsar.id mencantumkan `Content-Signal: search=yes, ai-train=no, use=reference`; kutipan di sini dipakai sebagai rujukan dengan atribusi URL, bukan bahan latih model.
+- Koreksi dan tambahan dipersilakan lewat issue yang sama.
+
 ## Lisensi
 
 [MIT](LICENSE). Bebas dipakai, disalin, dan diubah.
