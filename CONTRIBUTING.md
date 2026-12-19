@@ -29,7 +29,10 @@ Kalau bekerja di lokal, jalankan `python3 install.py --check` sebelum mengirim.
 
 1. **Hanya hadis dari Shahih al-Bukhari dan/atau Shahih Muslim.**
 2. **Nomor wajib bisa dicek.** Penomoran mengikuti sunnah.com (Bukhari: Fathul Bari; Muslim: Muhammad Fu'ad Abdul Baqi). Sertakan tautannya di pull request.
-3. **Sabda utuh, bukan potongan.** Pilih hadis yang sabda Nabi ﷺ pada nomor itu memang pendek, lalu terjemahkan seluruhnya. Jangan mengambil satu kalimat dari hadis yang panjang. Sanad dan kisah pengantarnya tidak perlu ikut. Sebutkan rujukan terjemahan bila ada.
+3. **Jangan sampai salah nisbat.** Sanad dan kisah pengantar tidak perlu ikut. Sebutkan rujukan terjemahan bila ada.
+   - **Sabda Nabi ﷺ:** ditulis langsung. Pilih yang sabdanya memang pendek lalu terjemahkan seluruhnya; jangan mengambil satu kalimat dari sabda yang panjang.
+   - **Riwayat sahabat tentang Nabi ﷺ:** tulis sebagai berita ("Nabi ﷺ melarang …"), jangan seolah ucapan beliau.
+   - **Perkataan sahabat:** wajib diawali nama sahabatnya ("Mu'adz bin Jabal: …").
 4. **Pendek.** Teks tampil sebagai teks loading di terminal; maksimal ±110 karakter. Kalau terjemahan utuhnya lebih panjang dari itu, pilih hadis lain.
 5. **Netral.** Hindari pilihan yang dimaksudkan untuk menyerang kelompok atau mazhab tertentu.
 
