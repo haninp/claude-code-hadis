@@ -97,15 +97,22 @@ Or delete the `spinnerVerbs` key from `settings.json`.
 
 ## About the content
 
-This collection intentionally includes only **hadiths in which the Prophet's words ﷺ are short**, so they can be shown in full rather than as an excerpt from a longer hadith. The chain of narration and any surrounding story or dialogue are not shown, and wording can differ slightly between narrations. The Indonesian and English translations have not been reviewed by a scholar and are not a basis for religious rulings. For the full narrations and their context, see [sunnah.com/bukhari](https://sunnah.com/bukhari) or [sunnah.com/muslim](https://sunnah.com/muslim) and ask people of knowledge. Found a mistake? [Report it here](https://github.com/haninp/claude-code-hadis/issues/new/choose).
+This collection holds three kinds of short text from Sahih al-Bukhari and Sahih Muslim, and the phrasing tells them apart:
+
+- **Sayings of the Prophet ﷺ** — written directly with no leading name; only short ones that can be shown in full.
+- **Companions' reports about the Prophet ﷺ** — what he commanded, forbade or did, e.g. "The Prophet ﷺ forbade …". These are not his spoken words.
+- **Sayings of the Companions** — start with the Companion's name, e.g. "Mu'adh ibn Jabal: …". These are not hadiths of the Prophet ﷺ.
+
+The chain of narration and any surrounding story or dialogue are not shown, legal details do not fit on one line, and wording can differ slightly between narrations. The Indonesian and English translations have not been reviewed by a scholar and are not a basis for religious rulings. For the full narrations and their context, see [sunnah.com/bukhari](https://sunnah.com/bukhari) or [sunnah.com/muslim](https://sunnah.com/muslim) and ask people of knowledge. Found a mistake? [Report it here](https://github.com/haninp/claude-code-hadis/issues/new/choose).
 
 ## Quote treasury (`kutipan.json`)
 
-This file is **not** used for the loading text. It holds 169 Indonesian quote wordings taken from articles on [atsar.id](https://www.atsar.id), covering 152 hadith numbers (Bukhari 61, Muslim 108), kept as reference material.
+This file is **not** used for the loading text. It holds 96 Indonesian quotes of the Prophet's words ﷺ taken from articles on [atsar.id](https://www.atsar.id), covering 89 hadith numbers (Bukhari 28, Muslim 61), kept as reference material.
 
-Each entry: `teks` (the quote as it appears in the article), `sumber` (number, sunnah.com numbering), `url` (source article), `judul`, `tanggal` (`YYYY-MM`, parsed from the article URL).
+Each entry: `teks` (the quote as it appears in the article), `sumber` (hadith number; Muslim uses the Abdul Baqi numbering as on sunnah.com), `url` (source article), `judul`, `tanggal` (`YYYY-MM`, parsed from the article URL).
 
-- Numbers are matched to sunnah.com numbering; **the wording is not scholar-reviewed** — it may be a fragment or a paraphrase, and narrations differ slightly. Not a fatwa reference.
+- Companion narrations, article authors' comments, Quran excerpts and quotes not found in Bukhari or Muslim have been removed. Numbers were matched against the Arabic wording in [hadith-api](https://github.com/fawazahmed0/hadith-api); they have not been checked one by one on sunnah.com and may differ from the number the source article gives.
+- **The wording is not scholar-reviewed** — it may be a fragment or a paraphrase, and narrations differ slightly. Not a fatwa reference.
 - Filter applied: 25–160 characters, at least 5 words, no digits/`HR`/brackets/URLs, no Arabic script, ends with punctuation.
 - `install.py` does not read this file; only `hadis.json` feeds the spinner.
 - atsar.id declares `Content-Signal: search=yes, ai-train=no, use=reference`; quotes here are used as reference with URL attribution, never as training data.
