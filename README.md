@@ -8,6 +8,8 @@ Ganti teks loading di [Claude Code](https://claude.com/claude-code) ("Thinking�
 ✻ Setiap kebaikan adalah sedekah (HR. Bukhari 6021)…
 ```
 
+> **Disclaimer:** teks hadis hanya muncul di Claude Code yang dijalankan di **terminal** dan di **ekstensi VS Code**. Di aplikasi Claude Desktop, teksnya tidak muncul.
+
 Kumpulan hadisnya ada di [`hadis.json`](hadis.json) dan terbuka untuk dikoreksi, ditambah, atau diganti oleh siapa saja. Lihat [CONTRIBUTING.md](CONTRIBUTING.md).
 
 ## Cara pasang

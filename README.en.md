@@ -8,6 +8,8 @@ Replace the loading text in [Claude Code](https://claude.com/claude-code) ("Thin
 ✻ Every good deed is charity (Bukhari 6021)…
 ```
 
+> **Disclaimer:** the hadiths only appear in Claude Code running in the **terminal** and in the **VS Code extension**. They do not appear in the Claude Desktop app.
+
 The collection lives in [`hadis.json`](hadis.json) (the `en` field is the English text) and anyone can correct or add to it. See [CONTRIBUTING.md](CONTRIBUTING.md) (in Indonesian; issues and pull requests in English are welcome).
 
 ## Install
